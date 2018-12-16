@@ -9,7 +9,8 @@ Available directions are glowed by green color. Then unit attacks opponent unit 
 Enjoy!)
 
 ## Used third party
-[Zenject](https://github.com/svermeulen/Zenject))
+[Zenject](https://github.com/svermeulen/Zenject)
+
 [ML agents](https://github.com/Unity-Technologies/ml-agents)
 
 
