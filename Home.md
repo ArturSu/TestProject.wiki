@@ -1,6 +1,6 @@
 # Turn-based strategy
 
-![](https://imgur.com/a/ZHq2MeS)
+![](https://i.imgur.com/SAKE0vE.png)
 
 ## Description
 Controlled by player units(blue color) start game on the nearest part of the board.
